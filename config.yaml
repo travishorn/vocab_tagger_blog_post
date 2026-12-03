@@ -1,0 +1,50 @@
+model: typesafe/jev-1.14
+additional_notes: >
+  Classify the word alone. Use the example sentence only to disambiguate the
+  intended meaning and grammatical role of the word in context.
+minimum_confidence: 0.6
+tags:
+  - name: Activity
+    instructions: Does the word denote an activity, sport, hobby, or physical action?
+    true_when: "The word names or describes an activity, sport, hobby, task, or action (e.g., swimming, soccer, cooking)."
+    false_when: "The word is a person, object, place, quality, or abstract/stative verb (e.g., chair, happy, exist)."
+
+  - name: Adjective
+    instructions: Is the word used as an adjective in the example sentence?
+    true_when: "The word modifies a noun or pronoun to describe a quality, state, or trait."
+    false_when: "The word functions as a noun, verb, adverb, pronoun, or determiner (e.g., the, my, very)."
+
+  - name: Health
+    instructions: Does the word relate to health, medicine, or the body?
+    true_when: "The word refers to the body, anatomy, illness, symptoms, fitness, or medical care."
+    false_when: "The word has no health or body meaning itself, even if the example sentence is about health."
+
+  - name: Nature
+    instructions: Does the word belong to the natural world?
+    true_when: "The word refers to a plant, animal, weather, landscape, natural element, or outdoor feature."
+    false_when: "The word refers to a human-made item, building, or unrelated concept, even if the example sentence is about the outdoors."
+
+  - name: Navigation
+    instructions: Does the word express navigation, direction, or wayfinding?
+    true_when: "The word refers to a direction, compass point, route, turn, map, or wayfinding action."
+    false_when: "The word names a general place, object, or motion without directional or route meaning."
+
+  - name: Noun
+    instructions: Is the word used as a noun in the example sentence?
+    true_when: "The word names a person, place, thing, substance, event, or idea (including proper nouns)."
+    false_when: "The word functions as a pronoun, verb, adjective, adverb, or particle in the example sentence."
+
+  - name: People
+    instructions: Does the word refer to a person, group of people, or human relationship?
+    true_when: "The word names a person, profession, role, social group, or relationship."
+    false_when: "The word is a pronoun, action, trait, object, or place, even if people appear in the example sentence."
+
+  - name: Pronoun
+    instructions: Is the word used as a pronoun in the example sentence?
+    true_when: "The word replaces a noun or noun phrase (e.g., I, you, it, they, someone, who, standalone 'this')."
+    false_when: "The word is a noun, proper name, or a determiner modifying a following noun (e.g., 'this book')."
+
+  - name: Verb
+    instructions: Is the word used as a verb in the example sentence?
+    true_when: "The word expresses an action, occurrence, or state of being as a verb."
+    false_when: "The word functions as a noun, adjective, adverb, or other non-verb in the example sentence."
